@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Unified Chess Report 20260321_231907_146882</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; margin: 24px; color: #1d1d1d; background: #f4f6f7; }
+    .card { background: #ffffff; border: 1px solid #d9dfe3; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+    h1 { font-size: 24px; margin: 0 0 10px; }
+    h2 { font-size: 18px; margin: 0 0 8px; }
+    .meta { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; }
+    .meta b { color: #2e4b5f; }
+    table { border-collapse: collapse; width: 100%; font-size: 12px; }
+    th, td { border-bottom: 1px solid #ebeff2; text-align: left; padding: 6px 8px; vertical-align: top; }
+    th { background: #f7fafc; color: #29495d; position: sticky; top: 0; }
+    .table-wrap { max-height: 500px; overflow: auto; border: 1px solid #e7ecef; }
+    .small { font-size: 11px; color: #555; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Game Summary (Advanced Mode)</h1>
+    <div class="small">Switch report mode: <a href='20260321_231907_146882_simple.html'>Simple Mode</a> | <a href='20260321_231907_146882.html'>Advanced Mode</a></div>
+    <div class="meta">
+      <div><b>Game:</b> 20260321_231907_146882</div>
+      <div><b>Mode:</b> simulation</div>
+      <div><b>Result:</b> white_win</div>
+      <div><b>Status:</b> checkmate_white</div>
+      <div><b>White:</b> improved (v1)</div>
+      <div><b>Black:</b> improved (v1)</div>
+      <div><b>Opening:</b> Unknown opening</div>
+      <div><b>Total moves:</b> 15</div>
+      <div><b>Duration:</b> 44.10s</div>
+      <div><b>Final eval:</b> +5.00</div>
+      <div><b>Judge:</b> AI_Improved (judge_v1)</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Judge Evaluation Graph</h2>
+    <svg width='960' height='280' viewBox='0 0 960 280' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='100%' height='100%' fill='#fbfbfb'/><line x1='44' y1='135.0' x2='946' y2='135.0' stroke='#8f8f8f' stroke-width='1'/><line x1='44' y1='95.3' x2='946' y2='95.3' stroke='#d4e6d2' stroke-width='1'/><line x1='44' y1='174.7' x2='946' y2='174.7' stroke='#f0d2d2' stroke-width='1'/><polyline points='44.0,138.7 75.1,139.8 106.2,140.3 137.3,134.7 168.4,139.9 199.5,139.9 230.6,143.5 261.7,142.9 292.8,160.4 323.9,144.5 355.0,144.5 386.1,121.4 417.2,153.9 448.3,139.7 479.4,136.9 510.6,140.0 541.7,149.0 572.8,148.4 603.9,151.3 635.0,145.7 666.1,162.2 697.2,148.4 728.3,159.1 759.4,143.3 790.5,149.0 821.6,145.0 852.7,150.2 883.8,140.4 914.9,150.4 946.0,142.3' fill='none' stroke='#1f5f99' stroke-width='2'/><text x='44' y='12' font-size='11' fill='#2b2b2b'>+12.00</text><text x='44' y='131.0' font-size='11' fill='#2b2b2b'>0.00</text><text x='44' y='276' font-size='11' fill='#2b2b2b'>-12.00</text></svg>
+  </div>
+
+  <div class="card">
+    <h2>Judge Accuracy</h2>
+    <table>
+      <thead><tr><th>Side</th><th>Moves</th><th>Accuracy</th><th>Avg CPL</th><th>Best</th><th>Strong</th><th>Good</th><th>Inaccuracy</th><th>Mistake</th><th>Blunder</th></tr></thead>
+      <tbody>
+        <tr><td>White</td><td>15</td><td>86.04%</td><td>85.87</td><td>3</td><td>1</td><td>6</td><td>4</td><td>0</td><td>1</td></tr>
+        <tr><td>Black</td><td>15</td><td>90.56%</td><td>61.07</td><td>4</td><td>3</td><td>3</td><td>4</td><td>1</td><td>0</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Confidence vs Reality Mismatch</h2>
+    <table>
+      <thead><tr><th>Side</th><th>Avg mismatch</th><th>High-confidence mistakes/blunders</th></tr></thead>
+      <tbody>
+        <tr><td>White</td><td>0.223</td><td>0</td></tr>
+        <tr><td>Black</td><td>0.251</td><td>0</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Paired Moves (White | Black)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>White Move</th><th>White Eval</th><th>White Quality</th><th>White Judge Verdict</th><th>Black Move</th><th>Black Eval</th><th>Black Quality</th><th>Black Judge Verdict</th></tr></thead>
+        <tbody><tr><td>1</td><td><div><b>a2a3</b></div><div class='small'>Judge best: g1f3</div><div class='small'>Opponent best reply: b8c6</div></td><td>+0.12 -> -0.37 (d-0.49)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e8f6ec;color:#5aa874;font-weight:700'>Good</span></td><td>Good move with only a small objective concession.</td><td><div><b>b8a6</b></div><div class='small'>Judge best: g8h6</div><div class='small'>Opponent best reply: g1f3</div></td><td>-0.48 -> -0.48 (d+0.00)</td><td><span style='padding:2px 6px;border-radius:999px;background:#dff1e3;color:#2f8f4e;font-weight:700'>Best</span></td><td>Objectively best move in this position.</td></tr><tr><td>2</td><td><div><b>a3a4</b></div><div class='small'>Judge best: b1c3</div><div class='small'>Opponent best reply: g8f6</div></td><td>-0.02 -> -0.53 (d-0.51)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e8f6ec;color:#5aa874;font-weight:700'>Good</span></td><td>Good move with only a small objective concession.</td><td><div><b>a8b8</b></div><div class='small'>Judge best: g8f6</div><div class='small'>Opponent best reply: g1f3</div></td><td>-0.70 -> +0.03 (d+0.73)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e8f6ec;color:#5aa874;font-weight:700'>Good</span></td><td>Good move with only a small objective concession.</td></tr><tr><td>3</td><td><div><b>a4a5</b></div><div class='small'>Judge best: b1a3</div><div class='small'>Opponent best reply: g8f6</div></td><td>-0.46 -> -0.49 (d-0.03)</td><td><span style='padding:2px 6px;border-radius:999px;background:#dff1e3;color:#2f8f4e;font-weight:700'>Best</span></td><td>Objectively best move in this position.</td><td><div><b>b8a8</b></div><div class='small'>Judge best: g8f6</div><div class='small'>Opponent best reply: g1f3</div></td><td>-0.69 -> -0.49 (d+0.20)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e3f4e7;color:#3d9f5c;font-weight:700'>Strong</span></td><td>Strong practical move close to the best line.</td></tr><tr><td>4</td><td><div><b>b2b3</b></div><div class='small'>Judge best: g1f3</div><div class='small'>Opponent best reply: g8f6</div></td><td>-0.21 -> -0.86 (d-0.65)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e8f6ec;color:#5aa874;font-weight:700'>Good</span></td><td>Good move with only a small objective concession.</td><td><div><b>a8b8</b></div><div class='small'>Judge best: g8f6</div><div class='small'>Opponent best reply: b1c3</div></td><td>-1.06 -> -0.80 (d+0.26)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e3f4e7;color:#3d9f5c;font-weight:700'>Strong</span></td><td>Strong practical move close to the best line.</td></tr><tr><td>5</td><td><div><b>b3b4</b></div><div class='small'>Judge best: b1c3</div><div class='small'>Opponent best reply: a6b4</div></td><td>-0.80 -> -2.56 (d-1.76)</td><td><span style='padding:2px 6px;border-radius:999px;background:#fff2c9;color:#d19e33;font-weight:700'>Inaccuracy</span></td><td>Inaccuracy: a stronger move was available (b1c3).</td><td><div><b>b8a8</b></div><div class='small'>Judge best: a6b4</div><div class='small'>Opponent best reply: b4b5</div></td><td>-2.00 -> -0.96 (d+1.04)</td><td><span style='padding:2px 6px;border-radius:999px;background:#fff2c9;color:#d19e33;font-weight:700'>Inaccuracy</span></td><td>Inaccuracy: a stronger move was available (a6b4).</td></tr><tr><td>6</td><td><div><b>b4b5</b></div><div class='small'>Judge best: a1a4</div><div class='small'>Opponent best reply: a6c5</div></td><td>-1.14 -> -0.96 (d+0.18)</td><td><span style='padding:2px 6px;border-radius:999px;background:#dff1e3;color:#2f8f4e;font-weight:700'>Best</span></td><td>Objectively best move in this position.</td><td><div><b>a8b8</b></div><div class='small'>Judge best: a6c5</div><div class='small'>Opponent best reply: b5a6</div></td><td>-1.13 -> +1.37 (d+2.50)</td><td><span style='padding:2px 6px;border-radius:999px;background:#ffd9bf;color:#d46e2f;font-weight:700'>Mistake</span></td><td>Mistake: this move significantly worsens the position. Better was a6c5.</td></tr><tr><td>7</td><td><div><b>b5b6</b></div><div class='small'>Judge best: b5a6</div><div class='small'>Opponent best reply: c7b6</div></td><td>+1.37 -> -1.91 (d-3.28)</td><td><span style='padding:2px 6px;border-radius:999px;background:#ffc7c7;color:#bc3434;font-weight:700'>Blunder</span></td><td>This move creates a tactical collapse (fork/skewer/discovered tactic risk). Better was b5a6.</td><td><div><b>b8a8</b></div><div class='small'>Judge best: c7b6</div><div class='small'>Opponent best reply: b6c7</div></td><td>-1.42 -> -0.47 (d+0.95)</td><td><span style='padding:2px 6px;border-radius:999px;background:#fff2c9;color:#d19e33;font-weight:700'>Inaccuracy</span></td><td>Inaccuracy: a stronger move was available (c7b6).</td></tr><tr><td>8</td><td><div><b>b6a7</b></div><div class='small'>Judge best: b6a7</div><div class='small'>Opponent best reply: g8f6</div></td><td>-0.57 -> -0.19 (d+0.38)</td><td><span style='padding:2px 6px;border-radius:999px;background:#dff1e3;color:#2f8f4e;font-weight:700'>Best</span></td><td>Objectively best move in this position.</td><td><div><b>a8a7</b></div><div class='small'>Judge best: g8f6</div><div class='small'>Opponent best reply: b1c3</div></td><td>-0.50 -> -0.50 (d+0.00)</td><td><span style='padding:2px 6px;border-radius:999px;background:#dff1e3;color:#2f8f4e;font-weight:700'>Best</span></td><td>Objectively best move in this position.</td></tr><tr><td>9</td><td><div><b>c2c3</b></div><div class='small'>Judge best: b1c3</div><div class='small'>Opponent best reply: a6c5</div></td><td>+0.01 -> -1.41 (d-1.42)</td><td><span style='padding:2px 6px;border-radius:999px;background:#fff2c9;color:#d19e33;font-weight:700'>Inaccuracy</span></td><td>Inaccuracy: a stronger move was available (b1c3).</td><td><div><b>g8f6</b></div><div class='small'>Judge best: g8f6</div><div class='small'>Opponent best reply: g1f3</div></td><td>-1.09 -> -1.35 (d-0.26)</td><td><span style='padding:2px 6px;border-radius:999px;background:#dff1e3;color:#2f8f4e;font-weight:700'>Best</span></td><td>Objectively best move in this position.</td></tr><tr><td>10</td><td><div><b>c3c4</b></div><div class='small'>Judge best: d2d4</div><div class='small'>Opponent best reply: a6c5</div></td><td>-1.33 -> -1.64 (d-0.31)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e3f4e7;color:#3d9f5c;font-weight:700'>Strong</span></td><td>Strong practical move close to the best line.</td><td><div><b>h8g8</b></div><div class='small'>Judge best: a6c5</div><div class='small'>Opponent best reply: b1c3</div></td><td>-1.20 -> -1.08 (d+0.12)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e3f4e7;color:#3d9f5c;font-weight:700'>Strong</span></td><td>Strong practical move close to the best line.</td></tr><tr><td>11</td><td><div><b>c4c5</b></div><div class='small'>Judge best: b1c3</div><div class='small'>Opponent best reply: a6c5</div></td><td>-1.08 -> -2.74 (d-1.66)</td><td><span style='padding:2px 6px;border-radius:999px;background:#fff2c9;color:#d19e33;font-weight:700'>Inaccuracy</span></td><td>Inaccuracy: a stronger move was available (b1c3).</td><td><div><b>g8h8</b></div><div class='small'>Judge best: a6c5</div><div class='small'>Opponent best reply: c1a3</div></td><td>-2.18 -> -1.35 (d+0.83)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e8f6ec;color:#5aa874;font-weight:700'>Good</span></td><td>Good move with only a small objective concession.</td></tr><tr><td>12</td><td><div><b>c5c6</b></div><div class='small'>Judge best: c1a3</div><div class='small'>Opponent best reply: d7c6</div></td><td>-1.35 -> -2.43 (d-1.08)</td><td><span style='padding:2px 6px;border-radius:999px;background:#fff2c9;color:#d19e33;font-weight:700'>Inaccuracy</span></td><td>Inaccuracy: a stronger move was available (c1a3).</td><td><div><b>h8g8</b></div><div class='small'>Judge best: d7c6</div><div class='small'>Opponent best reply: c6d7</div></td><td>-1.87 -> -0.84 (d+1.03)</td><td><span style='padding:2px 6px;border-radius:999px;background:#fff2c9;color:#d19e33;font-weight:700'>Inaccuracy</span></td><td>Inaccuracy: a stronger move was available (d7c6).</td></tr><tr><td>13</td><td><div><b>c6b7</b></div><div class='small'>Judge best: c6d7</div><div class='small'>Opponent best reply: c8b7</div></td><td>-0.84 -> -1.41 (d-0.57)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e8f6ec;color:#5aa874;font-weight:700'>Good</span></td><td>Good move with only a small objective concession.</td><td><div><b>c8b7</b></div><div class='small'>Judge best: c8b7</div><div class='small'>Opponent best reply: b1c3</div></td><td>-0.82 -> -1.01 (d-0.19)</td><td><span style='padding:2px 6px;border-radius:999px;background:#dff1e3;color:#2f8f4e;font-weight:700'>Best</span></td><td>Objectively best move in this position.</td></tr><tr><td>14</td><td><div><b>d2d3</b></div><div class='small'>Judge best: b1c3</div><div class='small'>Opponent best reply: a6c5</div></td><td>-1.01 -> -1.53 (d-0.52)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e8f6ec;color:#5aa874;font-weight:700'>Good</span></td><td>Good move with only a small objective concession.</td><td><div><b>d8c8</b></div><div class='small'>Judge best: a6c5</div><div class='small'>Opponent best reply: c1e3</div></td><td>-1.53 -> -0.54 (d+0.99)</td><td><span style='padding:2px 6px;border-radius:999px;background:#fff2c9;color:#d19e33;font-weight:700'>Inaccuracy</span></td><td>Inaccuracy: a stronger move was available (a6c5).</td></tr><tr><td>15</td><td><div><b>d3d4</b></div><div class='small'>Judge best: b1c3</div><div class='small'>Opponent best reply: a6b4</div></td><td>-0.95 -> -1.55 (d-0.60)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e8f6ec;color:#5aa874;font-weight:700'>Good</span></td><td>Good move with only a small objective concession.</td><td><div><b>b7a8</b></div><div class='small'>Judge best: c7c5</div><div class='small'>Opponent best reply: b1c3</div></td><td>-1.25 -> -0.74 (d+0.51)</td><td><span style='padding:2px 6px;border-radius:999px;background:#e8f6ec;color:#5aa874;font-weight:700'>Good</span></td><td>Good move with only a small objective concession.</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Critical Turning Points</h2>
+    <table>
+      <thead><tr><th>Ply</th><th>Side</th><th>Move</th><th>Judge Eval</th><th>Class</th><th>Explanation</th></tr></thead>
+      <tbody><tr><td>13</td><td>white</td><td>b5b6</td><td>-1.91</td><td>blunder</td><td>This move creates a tactical collapse (fork/skewer/discovered tactic risk). Better was b5a6.</td></tr><tr><td>12</td><td>black</td><td>a8b8</td><td>+1.37</td><td>mistake</td><td>Mistake: this move significantly worsens the position. Better was a6c5.</td></tr><tr><td>9</td><td>white</td><td>b3b4</td><td>-2.56</td><td>inaccuracy</td><td>Inaccuracy: a stronger move was available (b1c3).</td></tr><tr><td>21</td><td>white</td><td>c4c5</td><td>-2.74</td><td>inaccuracy</td><td>Inaccuracy: a stronger move was available (b1c3).</td></tr><tr><td>17</td><td>white</td><td>c2c3</td><td>-1.41</td><td>inaccuracy</td><td>Inaccuracy: a stronger move was available (b1c3).</td></tr><tr><td>23</td><td>white</td><td>c5c6</td><td>-2.43</td><td>inaccuracy</td><td>Inaccuracy: a stronger move was available (c1a3).</td></tr><tr><td>10</td><td>black</td><td>b8a8</td><td>-0.96</td><td>inaccuracy</td><td>Inaccuracy: a stronger move was available (a6b4).</td></tr><tr><td>24</td><td>black</td><td>h8g8</td><td>-0.84</td><td>inaccuracy</td><td>Inaccuracy: a stronger move was available (d7c6).</td></tr><tr><td>28</td><td>black</td><td>d8c8</td><td>-0.54</td><td>inaccuracy</td><td>Inaccuracy: a stronger move was available (a6c5).</td></tr><tr><td>14</td><td>black</td><td>b8a8</td><td>-0.47</td><td>inaccuracy</td><td>Inaccuracy: a stronger move was available (c7b6).</td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Model Reasoning Pages</h2>
+    <div class="small">
+      <a href="20260321_231907_146882_reasoning_basic.html">AI_Basic reasoning</a> |
+      <a href="20260321_231907_146882_reasoning_improved.html">AI_Improved reasoning</a>
+    </div>
+  </div>
+</body>
+</html>

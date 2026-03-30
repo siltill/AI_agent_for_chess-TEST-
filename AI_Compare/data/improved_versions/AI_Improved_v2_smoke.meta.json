@@ -1,0 +1,13 @@
+{
+  "version": "AI_Improved_v2_smoke",
+  "saved_at_utc": "2026-03-20T20:51:27Z",
+  "source_dataset": "C:\\Users\\boxdi\\Documents\\MyProjectsInIndia\\TestProject\\FinalProject\\AI_Compare\\data\\improved_selfplay.jsonl",
+  "provider": "AI_Improved",
+  "provider_version": "v1",
+  "dataset_metrics": {
+    "samples": 736,
+    "positions": 558
+  },
+  "report_mode": "advanced",
+  "source_mode": "snapshot_cli"
+}
